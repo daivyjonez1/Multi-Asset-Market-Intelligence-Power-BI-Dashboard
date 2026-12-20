@@ -10,6 +10,8 @@ This project goes beyond a traditional dashboard by integrating automated data i
 
 ## Live Dashboard Demo
 
+**[View the Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjBhY2M2MWItOTFmNC00MzhkLWE5ZDctNDE0NjU5NGIzYjE2IiwidCI6IjdlOWM0OGMyLTg0OTMtNDY0MS1iY2ViLTlkZTFiNThmZTA0NSJ9)**
+
 Below is a short interactive preview of the dashboard experience.
 
 ![Dashboard Demo](images/demo.gif)
